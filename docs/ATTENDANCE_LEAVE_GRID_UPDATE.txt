@@ -1,0 +1,23 @@
+Attendance Leave Grid Update
+
+Added on Attendance page:
+1. Monthly Holiday policy: 1 day every month, carried forward month by month.
+   Example: Jan = 1 available, Feb = 2 available, Mar = 3 available.
+2. Emergency Leave policy changed to 6 days per year.
+3. Casual Leave policy changed to 12 days per year.
+4. Circular balance indicators are shown in the grid for each employee:
+   MH = Monthly Holiday remaining
+   CL = Casual Leave remaining
+   EL = Emergency Leave remaining
+5. Date range leave view added on Attendance page.
+   Select From and To dates to see who took/applied leave in that range.
+6. Attendance grid status cycle updated:
+   Blank -> Present -> Absent -> Casual Leave -> Emergency Leave -> Monthly Holiday -> Half Day -> Present
+7. Save Attendance now saves current month records to SQLite.
+
+Run:
+npm install
+npm start
+
+Open:
+http://localhost:3000

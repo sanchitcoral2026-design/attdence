@@ -1,0 +1,12 @@
+Coral Hover 8 - Fix Pass
+
+Included fixes:
+1. Manual Attendance Grid: when a cell is cycled back to blank, the backend now deletes/clears the saved SQLite record so it stays blank after refresh/restart.
+2. Manual Attendance Grid: AL, CO, FL, WO and LOP statuses remain supported in the click-cycle.
+3. Edit Employee: Department and Designation fields are restored as selectable + manually typable fields using datalist suggestions.
+4. Email failures now show the real SMTP error message instead of only "Email failed".
+
+Important:
+- Keep your current coral_marine.db if you want to keep imported employees/attendance.
+- Keep your existing .env for SMTP/admin credentials.
+- Run npm install after extracting if node_modules is not present.

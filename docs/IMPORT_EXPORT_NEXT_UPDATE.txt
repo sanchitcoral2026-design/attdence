@@ -1,0 +1,10 @@
+Requested next update:
+- Single Import Excel button (.xlsx/.xls)
+- Single Export Excel button
+- Import data directly into SQLite
+- Import history table
+- Delete imported file history
+- Delete imported attendance from SQLite
+- Delete imported employees from SQLite
+- Confirmation before delete
+This file is a placeholder specification. Full code implementation requires updating both frontend and server import handlers.

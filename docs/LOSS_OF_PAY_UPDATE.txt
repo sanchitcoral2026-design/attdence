@@ -1,0 +1,7 @@
+Loss of Pay update added:
+- When requested CL/EL days exceed remaining balance, user gets a confirmation popup.
+- If confirmed, request is submitted as Loss of Pay.
+- Loss of Pay does not deduct CL/EL balances.
+- On approval, attendance is marked as Unpaid Leave with source Loss of Pay.
+- Salary deduction note is appended to the request reason.
+- Grid code displays LOP for Loss of Pay / Unpaid Leave.

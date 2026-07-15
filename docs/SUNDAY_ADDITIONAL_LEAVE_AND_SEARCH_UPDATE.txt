@@ -1,0 +1,6 @@
+Update included:
+- Sunday Present attendance earns 1 Additional Leave credit for the employee.
+- Additional Leave appears in Leave Management balance and interactive donut chart.
+- Additional Leave can be selected as a leave type and is deducted from earned Sunday credits.
+- Attendance grid search works by employee name, employee ID, employee number fields, department, designation, and status.
+- Attendance page cards remain policy-only until one employee is selected by name or ID/no.

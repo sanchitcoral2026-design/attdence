@@ -1,0 +1,5 @@
+Attendance card behavior update:
+- When no employee is filtered/selected, Emergency Leave and Casual Leave cards show company policy only.
+- No zero count circle is shown in default view.
+- When the employee filter matches exactly one employee, the cards show that employee's Used and Remaining leave counts.
+- Clearing the filter returns the cards to policy view.

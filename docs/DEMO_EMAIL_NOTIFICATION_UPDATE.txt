@@ -1,0 +1,8 @@
+Demo Email Notification Update
+
+Added demo email preview for leave approval/rejection:
+- When a manager approves a leave request, the app saves the approval and opens a demo email preview to the employee email.
+- When a manager rejects a leave request, the app saves the rejection and opens a demo email preview with the rejection reason.
+- No real email is sent in demo mode.
+- If employee email is missing, approval/rejection still saves and the app warns that the demo email cannot be sent.
+- Google Form sync now reads Employee Email and stores/updates it in the employee record.

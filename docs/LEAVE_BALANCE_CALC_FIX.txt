@@ -1,0 +1,7 @@
+Leave balance calculation fix:
+- Leave Management balance chart now calculates the full selected/current year, not only the current visible month.
+- Approved leave across month boundaries (e.g., 29 Jun to 04 Jul) is counted correctly.
+- CL/EL use the yearly paid leave pool: CL 12 + EL 6.
+- Requested type is consumed first; overflow consumes the other paid leave balance.
+- Extra days after CL+EL are exhausted remain Loss of Pay and do not show as remaining paid leave.
+- Duplicate counting between approved requests and attendance grid is prevented by employee/date.

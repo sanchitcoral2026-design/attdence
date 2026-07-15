@@ -1,0 +1,22 @@
+Coral Marine HRMS Leave Management Update
+
+Included fixes and features:
+1. Fixed valid employee selection issue by normalizing employee ID fields.
+2. Added Team Availability Today widget.
+3. Added circular leave balance analytics.
+4. Added Monthly Attendance Leave Calendar Grid.
+5. Added Leave Conflict Dashboard for overlapping approved leaves.
+6. Added Leave Heatmap.
+7. Added Date Range Leave View to show who applied leave between selected dates.
+8. Added Future 30 Days Leave Forecast with low manpower warning.
+9. Added Sunday Work and Comp Off table.
+10. Added Employee Detail Drawer panel.
+11. Added Leave Approval Timeline.
+
+Previous fixes retained:
+- Login/session fix.
+- SQLite save persistence.
+- Employee add persists after refresh.
+- Employee delete removes from SQLite.
+- Excel import save flow.
+- Attendance leave balance grid.
